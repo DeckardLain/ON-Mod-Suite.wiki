@@ -12,21 +12,26 @@
 ![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Email%20All%20Parents.png)
 * View Relationships from a student's card in a roster now includes a mailto link that includes all emails for this student's parents.
 ### Roster Student Count
+![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Roster%20Student%20Count.png)
 * Rosters (class, activity, community, and athletic groups) show total members, including teachers/coaches.  This also displays the total number of students in the group, which is a more useful number.
 ### Manual Attendance Sheet Improvements
 * Manual Attendance Sheet report added to roster reports menu and loads the class that you ran the report from.
 ### Roster Student Select
+![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Roster%20Student%20Select.png)
 * Specific students can be selected on class rosters, and the Send Communication menu then used to email those students, parents of those students, or both.
 ### Email Multiple Classes
+![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Email%20Multiple%20Classes.png)
 * Classes can be selected on Schedule & Performance page and email sent to students, parents, or everyone in selected classes.
 ### Classes Menu Sort Order
 * Classes menu can be sorted by period instead of the default alphabetical order. See the new Settings page on the resource board or click the link at the bottom of any page on the site.
 ### Classes Menu Default Page
 * The default page that classes open to from the Classes menu can be changed to Topics, Assignments, Schedule, or Roster instead of the default Bulletin Board.
 ### Reverse Attendance Default
+![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Reverse%20Attendance%20Default.png)
 * Adds option on the Record Attendance screen to set all students to Unexcused Absence, then allowing the teacher to one-click mark students as Present.
 ## For Offices
 ### User Module Selector
+![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/User%20Module%20Selector.png)
 * Adds links to user pages for quickly switching between module views
 ### People Finder Quick Select
 * Hit enter when searching with People Finder to open the first result
@@ -37,6 +42,7 @@
 ### Enroll in All
 * When editing group enrollments, add all displayed classes/groups.
 ### Advanced List User Links
+![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Advanced%20List%20User%20Links.png)
 * Advanced lists that include a User ID column will now link the User ID to their profile page.  The module and page it opens to is customizable and saved per list.
 ### Team Roster Link to Grades
 * Team rosters now have a View Grades link for each student, for quick access to Faculty->Progress page for the student.
