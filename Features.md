@@ -9,6 +9,7 @@
 * When enabled (turn on in Settings), all collapsed areas (identified by the down chevron), such as financial aid will be expanded automatically when the page loads. Also causes the Checklist page to load grouped by milestone.
 ## For Teachers
 ### Email all parents of a student from Roster Relationships
+![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Email%20All%20Parents.png)
 * View Relationships from a student's card in a roster now includes a mailto link that includes all emails for this student's parents.
 ### Roster Student Count
 * Rosters (class, activity, community, and athletic groups) show total members, including teachers/coaches.  This also displays the total number of students in the group, which is a more useful number.
