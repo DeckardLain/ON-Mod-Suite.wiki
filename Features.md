@@ -1,6 +1,6 @@
 # Current Features
 ## For Everyone
-### Convert Grad Year to Grade Level
+### Convert Grad Year to Grade Level![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Grade%20Level.png)
 * Roster cards can now display current grade level instead of graduation year or both (global setting saved in browser local storage and selectable from a new menu added to roster pages).
 ### WYSIWYG Editor Improvements
 * Default font size in WYSIWYG editors throughout the system is very small and hard to read (10px). Change this default on the script's settings page. Note that this does not change the final font size of the edited item, which is different depending on where this item is displayed. Ex: Announcement default is 15px, while pushpage appears to be 13px if no font size is selected in the editor.
