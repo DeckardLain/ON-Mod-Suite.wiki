@@ -3,3 +3,10 @@ ON Mod Suite is a user script created to enhance and fix various features of Bla
 Blackbaud has not explicitly forbidden the use of user scripts (I asked them directly), and the script is carefully coded to ensure that it does not cause excessive server load, which would violate Blackbaud's general terms of use. Double-check any specific terms in your Blackbaud contract before using the script.
 
 _**Disclaimer: This script is only minimally tested in Chrome.  Though the likelyhood of the script doing something catastrophic like delete all your grades is very small, use at your own risk.**_
+
+Key Features
+* Increase WYSIWYG editor default font sizes
+* Show grade level where grad year is displayed
+* Roster email improvements: select students, select multiple classes, send to all parents of a student
+* Profile quick switch between Core, Academics, Enrollment Management, Faculty views
+* Advanced lists - Open user profiles from results, send email to all results
