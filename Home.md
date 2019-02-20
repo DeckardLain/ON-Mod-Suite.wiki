@@ -4,7 +4,8 @@ Blackbaud has not explicitly forbidden the use of user scripts (I asked them dir
 
 _**Disclaimer: This script is only minimally tested in Chrome.  Though the likelyhood of the script doing something catastrophic like delete all your grades is very small, use at your own risk.**_
 
-Key Features
+
+## Key Features
 * Increase WYSIWYG editor default font sizes
 * Show grade level where grad year is displayed
 * Roster email improvements: select students, select multiple classes, send to all parents of a student
