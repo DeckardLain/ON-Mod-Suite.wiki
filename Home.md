@@ -4,6 +4,7 @@ Blackbaud has not explicitly forbidden the use of user scripts (I asked them dir
 
 _**Disclaimer: This script is only minimally tested in Chrome.  Though the likelihood of the script doing something catastrophic like delete all your grades is very small, use at your own risk.**_
 
+## [Installation & Usage](https://github.com/DeckardLain/ON-Mod-Suite/wiki/Installation-&-Usage)
 
 ## Key Features
 [See full list here](https://github.com/DeckardLain/ON-Mod-Suite/wiki/Features)
