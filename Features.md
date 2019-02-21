@@ -7,6 +7,9 @@
 * The (vertical) size of the editor is also very small. Expand button has been added, which can be clicked on to increase the size of the box.  Added in v1.6.1: The starting height of all editor boxes can be customized on the Settings page.
 ## Automatically Expand All
 * When enabled (turn on in Settings), all collapsed areas (identified by the down chevron), such as financial aid will be expanded automatically when the page loads. Also causes the Checklist page to load grouped by milestone.
+
+***
+
 # For Teachers
 ## Email all parents of a student from Roster Relationships
 ![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Email%20All%20Parents.png)
@@ -29,6 +32,9 @@
 ## Reverse Attendance Default
 ![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Reverse%20Attendance%20Default.png)
 * Adds option on the Record Attendance screen to set all students to Unexcused Absence, then allowing the teacher to one-click mark students as Present.
+
+***
+
 # For Offices
 ## User Module Selector
 ![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/User%20Module%20Selector.png)
