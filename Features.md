@@ -3,6 +3,7 @@
 ### Convert Grad Year to Grade Level![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Grade%20Level.png)
 * Roster cards can now display current grade level instead of graduation year or both (global setting saved in browser local storage and selectable from a new menu added to roster pages).
 ### WYSIWYG Editor Improvements
+![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/WYSIWYG%20Editor.png)
 * Default font size in WYSIWYG editors throughout the system is very small and hard to read (10px). Change this default on the script's settings page. Note that this does not change the final font size of the edited item, which is different depending on where this item is displayed. Ex: Announcement default is 15px, while pushpage appears to be 13px if no font size is selected in the editor.
 * The (vertical) size of the editor is also very small. Expand button has been added, which can be clicked on to increase the size of the box.  Added in v1.6.1: The starting height of all editor boxes can be customized on the Settings page.
 ### Automatically Expand All
@@ -49,12 +50,14 @@
 ### Page Number Navigation
 * Various Podium pages that contain lists, such as Advanced Lists, have Back/Next and page number links for navigation, but only at the top of the page. This copies the navigation area to the bottom of the page as well.
 ### Advanced List Favorites
+![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Favorite%20Lists.png)
 * Advanced lists can be individually added to a list of favorite lists that you can Copy or Run from the Core Dashboard.
 ### Highlight Invalid Attendance
 * Invalid attendance (class codes in Homeroom or non-class codes in classes) will be highlighted on the Student Attendance page to easily see which attendance entries need to be fixed.
 ### Official Notes Improvements
 * For Admissions Official Notes - options to move unread messages to top of the list and remove notes of type Admissions Only. Candidate names are also now linked to their checklist page.
 ### Email from Advanced List
+![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Email%20from%20Advanced%20List.png)
 * Advanced lists that contain an "E-Mail" field now have an additional link in the preview's header that can be used to send an email to all addresses in the list. v1.6.8 also added individual mailto links for each address in the table.
 ### Pushpage Improvements
 * Increase Distribution Group List Box Size - When creating or editing a distribution group, increases the size of the list selection box so that it is actually usable.
