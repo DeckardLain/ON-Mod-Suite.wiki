@@ -7,7 +7,7 @@ _**Disclaimer: This script is only minimally tested in Chrome.  Though the likel
 ## [Installation & Usage](https://github.com/DeckardLain/ON-Mod-Suite/wiki/Installation-&-Usage)
 
 ## Key Features
-[See full list here](https://github.com/DeckardLain/ON-Mod-Suite/wiki/Features)
+[See full list (>20 features) with screenshots here](https://github.com/DeckardLain/ON-Mod-Suite/wiki/Features)
 * Increase WYSIWYG editor default font sizes
 * Show grade level where grad year is displayed
 * Roster email improvements: select students, select multiple classes, send to all parents of a student
