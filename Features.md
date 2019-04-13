@@ -68,3 +68,8 @@
 * Increase Distribution Group List Box Size - When creating or editing a distribution group, increases the size of the list selection box so that it is actually usable.
 ## ENR-12 Shortcuts
 * To improve ENR-12 processing speed, when viewing registries for the ENR-12 form, shortcuts to view contract status or send email to the parent have been added. Also, when opening the contract list from the registration, the student link will open to their Academics->Groups page for adding additional programs.
+## Salutation Formulas
+* When entering address salutations, choose from a drop-down list of options generated from parent names.
+* Must edit address from student's contact card to properly detect parents (Parental Access must be granted).
+* Only first 2 relationships with Parental Access will be used.
+* Name prefixes are not available in the relationships panel, so an additional button is available to have the script open the parents' contact cards to grab their name prefixes.
