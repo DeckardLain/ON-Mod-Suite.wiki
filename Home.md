@@ -4,6 +4,16 @@ Blackbaud has not explicitly forbidden the use of user scripts (I asked them dir
 
 _**Disclaimer: This script is only minimally tested in Chrome.  Though the likelihood of the script doing something catastrophic like delete all your grades is very small, use at your own risk.**_
 
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
 ## [Installation & Usage](https://github.com/DeckardLain/ON-Mod-Suite/wiki/Installation-&-Usage)
 
 ## Key Features
