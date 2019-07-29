@@ -4,7 +4,9 @@ If you need assistance, please [let me know](mailto:syoshimura@hanalani.org).  I
 
 ## Required Changes
 * Row 7 - Change the @match statement to match your school's URL.
+> `// @match        https://yourschool.myschoolapp.com/*`
 * Main Section - change the schoolURL const to match your school's URL.
+> `const schoolURL = "https://yourschool.myschoolapp.com/"`
 
 ## Recommended Changes
 * The Settings page is implemented using a resource board post as a starting point.
