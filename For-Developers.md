@@ -1,0 +1,14 @@
+For other developers looking at the source code to understand it, add to it, and/or modify it, I'm going to try to explain the different things I ran into and what I did to make things work.  I am, by no means, an expert programmer, so forgive me for the poor design and such.  I am definitely open to suggestions, even for a complete restructuring of the entire thing if there's a better way to do things.
+
+* [User Script Metadata Block](https://wiki.greasespot.net/Metadata_Block)
+  * @require lines - Besides using jQuery for easier coding, the script also uses a function called waitForKeyElements because many of the pages on the site dynamically load content, and without this function, many page elements would be missed by the script when it is run, even when the script runs at document-end.
+* Main Section
+  * `this.$ = this.jQuery = jQuery.noConflict(true);`
+    * This line was added because conflicts between the jQuery used by the script's @require line and jQuery used by the myschoolapp site were causing Podium pages to fail loading.
+  * The section under the "Check for page hashchanges" comment was added because certain navigation actions would change the web page, but not cause the script to reload and act on the new page.
+
+* General Flow
+  * The main script function is gmMain, run every time the page loads or URL changes.
+  * First step is to identify what type of page is loaded, based on the URL.  This is done in the GetModule function.
+  * The switch statement in gmMain then determines what to do with the page.
+  * waitForKeyElements will wait until the specified element (identified by ID whenever possible) exists on the page, then calls the appropriate function.  In some instances, this will happen multiple times in a page load and even when such elements are created dynamically.
