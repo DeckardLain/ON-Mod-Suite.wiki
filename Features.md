@@ -75,3 +75,7 @@
 * Name prefixes are not available in the relationships panel, so an additional button is available to have the script open the parents' contact cards to grab their name prefixes.
 ## Admin Field Auto-Add
 * When selecting an Admin Viewable Only field, automatically add that field instead of requiring click on "Add Additional Field"
+## Highlight Row on Hover
+* Hard-to-read lists on podium pages now highlight on mouseover.
+## Manage Student Enrollments and List Role Access Keyboard Shortcuts
+* When in either of these areas, hover over an item in the list and press a keyboard shortcut to make the corresponding selection without needing to click the radio button.
