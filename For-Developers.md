@@ -19,3 +19,4 @@
   * Changing certain (maybe all?) form fields directly with jQuery or JavaScript won't necessarily allow saving those changes.  (See SalutationFormulas function)  After several failed attempts, adding this code to trigger the change event on the input field worked:`var event = document.createEvent("Event")`
 `event.initEvent("change", true, false)`
 `$("#TheInputField")[0].dispatchEvent(event)`
+  * `console.log("Function: " + arguments.callee.name)` at the beginning of every function is there for easier debugging: console in Chrome's DevTools will show functions that run and in what order.
