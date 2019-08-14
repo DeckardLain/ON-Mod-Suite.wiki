@@ -57,6 +57,8 @@
 ## Advanced List Favorites
 ![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Favorite%20Lists.png)
 * Advanced lists can be individually added to a list of favorite lists that you can Copy or Run from the Core Dashboard.
+* Link for each list can be copied and shared with other users, so they don't need to search for your list to run it. Recipients must be running the script for the link to work.
+* List IDs are displayed along with other list details, for easier reference when using the API to access lists.
 ## Highlight Invalid Attendance
 * Invalid attendance (class codes in Homeroom or non-class codes in classes) will be highlighted on the Student Attendance page to easily see which attendance entries need to be fixed.
 ## Official Notes Improvements
