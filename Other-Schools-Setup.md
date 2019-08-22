@@ -1,11 +1,13 @@
 **Other schools should be able to fork the code and make a few changes to get the script working on their own myschoolapp site.**
 
+To quickly try out the script, follow the installation instructions [here](https://github.com/DeckardLain/ON-Mod-Suite/wiki/Installation-&-Usage) to install our script, then click the Tampermonkey icon, go to Dashboard, then click the Edit icon for ON Mod Suite, make the required changes listed below, and Save (CTRL+S).
+
 If you need assistance, please [let me know](mailto:syoshimura@hanalani.org).  I'll do what I can to help!
 
 ## Required Changes
 * Row 7 - Change the @match statement to match your school's URL.
 > `// @match        https://yourschool.myschoolapp.com/*`
-* Main Section - change the schoolURL const to match your school's URL.
+* Main Section (right after the list of features) - change the schoolURL const to match your school's URL.
 > `const schoolURL = "https://yourschool.myschoolapp.com/"`
 
 ## Recommended Changes
