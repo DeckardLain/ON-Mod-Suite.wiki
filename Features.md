@@ -7,6 +7,8 @@
 * The (vertical) size of the editor is also very small. Expand button has been added, which can be clicked on to increase the size of the box.  Added in v1.6.1: The starting height of all editor boxes can be customized on the Settings page.
 ## Automatically Expand All
 * When enabled (turn on in Settings), all collapsed areas (identified by the down chevron), such as financial aid will be expanded automatically when the page loads. Also causes the Checklist page to load grouped by milestone.
+## Grade Textbox Sizes
+* Increased sizes of grade textboxes in Enter Grades by Class and Faculty Record Grades.
 
 ***
 
