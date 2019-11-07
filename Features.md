@@ -34,6 +34,8 @@
 ## Reverse Attendance Default
 ![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Reverse%20Attendance%20Default.png)
 * Adds option on the Record Attendance screen to set all students to Unexcused Absence, then allowing the teacher to one-click mark students as Present.
+## Class Assignments Default Date Filter
+* Set a default date filter (instead of always on Active) for class assignment pages.  Additional option "Current Quarter" pulls dates for the current quarter to fill in the start and end date for custom date range.
 
 ***
 
