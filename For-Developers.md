@@ -20,3 +20,10 @@
 `event.initEvent("change", true, false)`
 `$("#TheInputField")[0].dispatchEvent(event)`
   * `console.log("Function: " + arguments.callee.name)` at the beginning of every function is there for easier debugging: console in Chrome's DevTools will show functions that run and in what order.
+
+* Private Data
+  * There may be things that schools want to keep private, such as school-specific API URLs.  Some of the new script features access Google Web Apps that I have written to do data processing that would be infeasible to do in the user script.  Instead of putting the URL in the public user script, the following method is used to keep the URL secure, but still usable by the script.
+    * The Settings page (resource board) must have an Embed widget added to it.
+    * In the embed code, add `<input type="hidden" id="id-for-your-data" value="value for your data">`
+    * Near the top of the GenerateSettingsPage function that runs when the Settings page loads, is a section that does `localStorage.setItem("id-for-your-data", $("#id-for-your-data").val())` to grab the data and save it to the browser's local storage for future use.
+    * Because the Settings page needs to be loaded before the script has these pieces of data, as of version 2.6.0, the script checks if it's the first time the script has run since it was last updated, and if so, opens the Settings page automatically in a new tab.  This also serves as a notification for the user and reminder of the settings available to them.
