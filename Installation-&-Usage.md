@@ -1,7 +1,7 @@
 # Installation
 * First, you must be running a modern web browser (such as Chrome or Firefox) that supports installation of a userscript manager plugin.
 * Install a userscript manager (The instructions on this page are based on [Tampermonkey](https://tampermonkey.net/)).
-* Load the script in your browser by clicking [this link](https://github.com/DeckardLain/ON-Mod-Suite/raw/Generic/ON%20Mod%20Suite.user.js).  
+* Load the script in your browser by clicking [this link](https://github.com/DeckardLain/ON-Mod-Suite/raw/Generic/ON%20Mod%20Suite.user.js) (This will install the Generic edition, which is missing some school-specific features, but should work on any myschoolapp site.)  
 * Click the Install button.
 * The Tampermonkey plugin will default to automatically check for script updates once per day.
 
