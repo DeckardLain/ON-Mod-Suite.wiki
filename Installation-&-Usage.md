@@ -1,7 +1,7 @@
 # Installation
 * First, you must be running a modern web browser (such as Chrome or Firefox) that supports installation of a userscript manager plugin.
 * Install a userscript manager (The instructions on this page are based on [Tampermonkey](https://tampermonkey.net/)).
-* Load the script in your browser by clicking [this link](https://github.com/DeckardLain/ON-Mod-Suite/raw/master/ON%20Mod%20Suite.user.js).  (Hanalani only.  Other schools, see [this page](https://github.com/DeckardLain/ON-Mod-Suite/wiki/Other-Schools-Setup) for more info.)
+* Load the script in your browser by clicking [this link](https://github.com/DeckardLain/ON-Mod-Suite/raw/master/ON%20Mod%20Suite.user.js).  (Hanalani only.  Other schools, see [this page](https://github.com/DeckardLain/ON-Mod-Suite/wiki/Other-Schools-Setup) for more info or install the [generic version of the script](https://github.com/DeckardLain/ON-Mod-Suite/raw/Generic/ON%20Mod%20Suite.user.js).)
 * Click the Install button.
 * The Tampermonkey plugin will default to automatically check for script updates once per day.
 
