@@ -1,6 +1,6 @@
-**Other schools should be able to fork the code and make a few changes to get the script working on their own myschoolapp site.**
+**For full functionality, other schools can fork the code (Master branch) and make a few changes to get the script working on their own myschoolapp site.**
 
-To quickly try out the script, follow the installation instructions [here](https://github.com/DeckardLain/ON-Mod-Suite/wiki/Installation-&-Usage) to install our script, then click the Tampermonkey icon, go to Dashboard, then click the Edit icon for ON Mod Suite, make the required changes listed below, and Save (CTRL+S).
+To quickly try out a generic version of the script that still includes most features, install the Tampermonkey plugin, then install the script from the Generic branch [here](https://github.com/DeckardLain/ON-Mod-Suite/raw/Generic/ON%20Mod%20Suite.user.js).
 
 If you need assistance, please [let me know](mailto:syoshimura@hanalani.org).  I'll do what I can to help!
 
