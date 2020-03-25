@@ -87,3 +87,6 @@
 * Hard-to-read lists on podium pages now highlight on mouseover.
 ## Manage Student Enrollments and List Role Access Keyboard Shortcuts
 * When in either of these areas, hover over an item in the list and press a keyboard shortcut to make the corresponding selection without needing to click the radio button.
+## Show All Section Sizes
+* When editing student enrollments, click a button to show section sizes on the grid next to each section number
+![Show All Section Sizes](https://github.com/DeckardLain/ON-Mod-Suite/blob/v2.7.0/Screenshots/Show%20All%20Section%20Sizes.png)
