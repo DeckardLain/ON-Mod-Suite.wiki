@@ -39,7 +39,8 @@
 * Set a default date filter (instead of always on Active) for class assignment pages.  Additional option "Current Quarter" pulls dates for the current quarter to fill in the start and end date for custom date range.
 ## Email Delimiter Default
 * If you change the delimiter option in the Send Communication screen, the script remembers your choice and automatically loads it next time.
-
+## Discussion Word Count
+![Discussion Word Count](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Discussion%20Word%20Count.png)
 
 ***
 
