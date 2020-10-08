@@ -93,3 +93,5 @@
 ## Show All Section Sizes
 * When editing student enrollments, click a button to show section sizes on the grid next to each section number
 ![Show All Section Sizes](https://github.com/DeckardLain/ON-Mod-Suite/blob/v2.7.0/Screenshots/Show%20All%20Section%20Sizes.png)
+## Impersonation Recent & Pinned
+* Show recently impersonated users and enable pinning of any user in the recent/past list for quick access.
