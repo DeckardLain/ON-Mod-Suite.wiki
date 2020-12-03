@@ -1,5 +1,6 @@
 # For Everyone
-## Convert Grad Year to Grade Level![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Grade%20Level.png)
+## Convert Grad Year to Grade Level
+![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Grade%20Level.png)
 * Roster cards can now display current grade level instead of graduation year or both (global setting saved in browser local storage and selectable from a new menu added to roster pages).
 ## WYSIWYG Editor Improvements
 ![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/WYSIWYG%20Editor.png)
@@ -95,3 +96,7 @@
 ![Show All Section Sizes](https://github.com/DeckardLain/ON-Mod-Suite/blob/v2.7.0/Screenshots/Show%20All%20Section%20Sizes.png)
 ## Impersonation Recent & Pinned
 * Show recently impersonated users and enable pinning of any user in the recent/past list for quick access.
+## Page Titles
+* When viewing a user profile page in Core, Academics, or Enrollment Management, set the page title in the browser to include the name and tab you're on, so you can actually use the browser history to see and navigate where you've been.
+
+![Page Titles](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Page%20Title.png)
