@@ -72,7 +72,7 @@
 ## Highlight Invalid Attendance
 * Invalid attendance (class codes in Homeroom or non-class codes in classes) will be highlighted on the Student Attendance page to easily see which attendance entries need to be fixed.
 ## Official Notes Improvements
-* For Admissions Official Notes - options to move unread messages to top of the list and remove notes of type Admissions Only. Candidate names are also now linked to their checklist page.
+* For Admissions Official Notes - option to remove notes of type Admissions Only. Candidate names are also now linked to their checklist page.
 ## Email from Advanced List
 ![](https://github.com/DeckardLain/ON-Mod-Suite/blob/master/Screenshots/Email%20from%20Advanced%20List.png)
 * Advanced lists that contain an "E-Mail" field now have an additional link in the preview's header that can be used to send an email to all addresses in the list. v1.6.8 also added individual mailto links for each address in the table.
